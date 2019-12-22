@@ -2,22 +2,22 @@
 
 ## University College London
 
-Gareth (Bryn) Parry, MSc 2019  
-Luxsika Rajendra, MSc 2019  
-Manisha Virdi, MSc 2019  
+**Gareth (Bryn) Parry**, MSc 2019  
+**Luxsika Rajendra**, MSc 2019  
+**Manisha Virdi**, MSc 2019  
 
 ## University of Sydney
 
 **Julius Adamson**, Honours 2018  
 **Nicholas Smith**, Honours 2018  
-**David Smith**, Postdoctoral Fellow 2017-18, now Lecturer, Federation University Australia [LinkedIn](https://www.linkedin.com/in/david-smith-8366325a/)  
+**David Smith**, Postdoctoral Fellow 2017–18, now Lecturer, Federation University Australia [LinkedIn](https://www.linkedin.com/in/david-smith-8366325a/)  
 **Conor Graham**, Honours 2017, now Business and Technology Integration Associate, Accenture [LinkedIn](https://www.linkedin.com/in/conor-graham/)  
-[https://www.linkedin.com/in/malcolm-spain-79121817/ **Malcolm Spain**], Postdoctoral Fellow 2015-17, now Research Scientist II, Vertex Pharmaceuticals
-**Sebastien Dath**, Honours 2017
-**Hung Phat Duong**, Honours 2017
-**Ryan Macdonald**, Visiting Student 2017 (University of Southampton)
-[https://www.linkedin.com/in/christopher-brown-9a8291145/ **Christopher Brown**], Honours 2016
-**Frank Jiang**, Honours 2016
+**Malcolm Spain**, Postdoctoral Fellow 2015–17, now Research Scientist II, Vertex Pharmaceuticals [LinkedIn](https://www.linkedin.com/in/malcolm-spain-79121817/)  
+**Sebastien Dath**, Honours 2017  
+**Hung Phat Duong**, Honours 2017  
+**Ryan Macdonald**, Visiting Student 2017 (University of Southampton)  
+**Christopher Brown**, Honours 2016 [LinkedIn](https://www.linkedin.com/in/christopher-brown-9a8291145/)  
+**Frank Jiang**, Honours 2016  
 [http://www.alicewilliamson.net/ **Alice Williamson**], Postdoctoral Fellow 2012-16, now Lecturer, University of Sydney
 [https://www.linkedin.com/in/haochuan-mao-a14031173/ **Haochuan Mao**], Visiting Student 2016 (Nanjing University), now PhD, Northwestern University
 [https://www.linkedin.com/in/hasini-murage-3a1533b4/ **Hasini Murage**], Honours 2015, now User Researcher, Australian Government Department of Human Services
