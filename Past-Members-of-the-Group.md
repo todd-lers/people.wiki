@@ -1,6 +1,6 @@
 # Todd Group Alumni
 
-(Hello lovely alumni - feel free to add/edit your entries below.)
+(Hello lovely alumni - feel free to update your entries below. e.g. with what you're doing, or recent pictures.)
 
 ## University College London
 
