@@ -1,5 +1,7 @@
 # Todd Group Alumni
 
+(Hello lovely alumni - feel free to add/edit your entries below.)
+
 ## University College London
 
 **Gareth (Bryn) Parry**, MSc 2019  
@@ -18,6 +20,9 @@
 **Ryan Macdonald**, Visiting Student 2017 (University of Southampton)  
 **Christopher Brown**, Honours 2016 [LinkedIn](https://www.linkedin.com/in/christopher-brown-9a8291145/)  
 **Frank Jiang**, Honours 2016  
+
+_Editing is done up to here..._
+
 [http://www.alicewilliamson.net/ **Alice Williamson**], Postdoctoral Fellow 2012-16, now Lecturer, University of Sydney
 [https://www.linkedin.com/in/haochuan-mao-a14031173/ **Haochuan Mao**], Visiting Student 2016 (Nanjing University), now PhD, Northwestern University
 [https://www.linkedin.com/in/hasini-murage-3a1533b4/ **Hasini Murage**], Honours 2015, now User Researcher, Australian Government Department of Human Services
