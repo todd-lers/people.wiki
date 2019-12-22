@@ -6,9 +6,9 @@ His research interests include the development of new ways to make molecules, pa
 
 He has a significant interest in open science, and how it may be used to accelerate research, with particular emphasis on open source discovery of new medicines. He founded and currently leads several open science consortia such as [Open Source Malaria (OSM)](http://opensourcemalaria.org/) (see the group's research page) and is a founder of a broader [Open Source Pharma](http://www.opensourcepharma.net/) movement. In 2011 he was awarded a New South Wales Scientist of the Year award in the Emerging Research category for his work in open science and in 2012 the OSM consortium was awarded one of three Wellcome Trust/Google/PLoS Accelerating Science Awards. For his open source research, Mat was selected for the Medicine Maker's Power List in [2017](https://themedicinemaker.com/power-list/2017/) and 2018. He is on the Editorial Boards of PLoS One, ChemistryOpen and Nature Scientific Reports. He lives in Greenwich, London, with his wife and two children.
 
-**Dr Fahima Idiris** (Postdoc 2019-)
+**Dr Fahima Idiris** (Postdoc 2019-, [LinkedIn](https://www.linkedin.com/in/fahima-idiris/))
 
-**Dr Dana Klug** (Postdoc 2019-)
+**Dr Dana Klug** (Postdoc 2019-, [LinkedIn](https://uk.linkedin.com/in/dana-klug-9829259a))
 
 **Ed Tse** (PhD student, [LinkedIn](https://www.linkedin.com/in/edwin-tse-92144155/), Twitter)
 
