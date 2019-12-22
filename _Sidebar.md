@@ -4,7 +4,7 @@
 ### Past
 [[Past Members of the Group]]
 
-### Events
+### Social Events
 
 [[2010]]
 
