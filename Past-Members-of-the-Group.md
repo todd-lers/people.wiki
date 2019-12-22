@@ -3,15 +3,15 @@
 ## University College London
 
 Gareth (Bryn) Parry, MSc 2019  
-Luxsika Rajendra, MSc 2019.
-Manisha Virdi, MSc 2019.
+Luxsika Rajendra, MSc 2019  
+Manisha Virdi, MSc 2019  
 
 ## University of Sydney
 
-**Julius Adamson**, Honours 2018.
-**Nicholas Smith**, Honours 2018.
-**David Smith**, Postdoctoral Fellow 2017-18, now Lecturer, Federation University Australia. [LinkedIn](https://www.linkedin.com/in/david-smith-8366325a/)
-[https://www.linkedin.com/in/conor-graham/ **Conor Graham**], Honours 2017, now Business and Technology Integration Associate, Accenture
+**Julius Adamson**, Honours 2018  
+**Nicholas Smith**, Honours 2018  
+**David Smith**, Postdoctoral Fellow 2017-18, now Lecturer, Federation University Australia [LinkedIn](https://www.linkedin.com/in/david-smith-8366325a/)  
+**Conor Graham**, Honours 2017, now Business and Technology Integration Associate, Accenture [LinkedIn](https://www.linkedin.com/in/conor-graham/)  
 [https://www.linkedin.com/in/malcolm-spain-79121817/ **Malcolm Spain**], Postdoctoral Fellow 2015-17, now Research Scientist II, Vertex Pharmaceuticals
 **Sebastien Dath**, Honours 2017
 **Hung Phat Duong**, Honours 2017
