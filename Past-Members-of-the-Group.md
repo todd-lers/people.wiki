@@ -2,7 +2,7 @@
 
 ## University College London
 
-Gareth (Bryn) Parry, MSc 2019.
+Gareth (Bryn) Parry, MSc 2019  
 Luxsika Rajendra, MSc 2019.
 Manisha Virdi, MSc 2019.
 
