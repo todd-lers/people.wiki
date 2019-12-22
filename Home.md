@@ -1,1 +1,3 @@
 This is the wiki for information on present and past members of the Todd group. Navigate using the menu to the right. The picture files can be found in the "code" link above.
+
+(All group members, past and present, are free to add and edit things here. If you're not sure how to do that then i) ask Mat for the relevant permissions and ii) see how to add things by clicking "edit")
