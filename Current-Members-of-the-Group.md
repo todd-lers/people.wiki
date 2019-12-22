@@ -1,0 +1,24 @@
+**Matthew Todd** (Principal Investigator, [LinkedIn](https://www.linkedin.com/in/matthew-todd-81633313/), [Twitter](https://twitter.com/MatToddChem), [Blog](https://intermolecular.wordpress.com/))
+
+Mat Todd was born in Manchester, England. He obtained his PhD in organic chemistry from Cambridge University in 1999, was a Wellcome Trust postdoc at The University of California, Berkeley, a college fellow back at Cambridge University, a lecturer at Queen Mary, University of London and between 2005 and 2018 was at the School of Chemistry, The University of Sydney. He is now Chair of Drug Discovery at University College London.
+
+His research interests include the development of new ways to make molecules, particularly how to make chiral molecules with new catalysts. He is also interested in making metal complexes that do unusual things when they meet biological molecules or metal ions. His lab motto is _To make the right molecule in the right place at the right time_, and his students are currently trying to work out what this means.
+
+He has a significant interest in open science, and how it may be used to accelerate research, with particular emphasis on open source discovery of new medicines. He founded and currently leads several open science consortia such as [Open Source Malaria (OSM)](http://opensourcemalaria.org/) (see the group's research page) and is a founder of a broader [Open Source Pharma](http://www.opensourcepharma.net/) movement. In 2011 he was awarded a New South Wales Scientist of the Year award in the Emerging Research category for his work in open science and in 2012 the OSM consortium was awarded one of three Wellcome Trust/Google/PLoS Accelerating Science Awards. For his open source research, Mat was selected for the Medicine Maker's Power List in [2017](https://themedicinemaker.com/power-list/2017/) and 2018. He is on the Editorial Boards of PLoS One, ChemistryOpen and Nature Scientific Reports. He lives in Greenwich, London, with his wife and two children.
+
+**Fahima Idiris** (Postdoc 2019-)
+
+**Dana Klug** (Postdoc 2019-)
+
+**Ed Tse** (PhD student, [LinkedIn](https://www.linkedin.com/in/edwin-tse-92144155/), Twitter)
+
+**Paul King** (PhD student, [LinkedIn](https://www.linkedin.com/in/paul-king-00547874/), Twitter)
+
+**Mathamsanqa Bhebhe** (PhD student, [LinkedIn](https://www.linkedin.com/in/mathamsanqa-bhebhe-b53281101/), Twitter)
+
+**Marat Korsik** (PhD student)
+
+**Jamie Batten** (PhD student, [LinkedIn](https://www.linkedin.com/in/jamie-michael-batten/))
+
+**Dmitrij Melechov** (PhD student)
+
