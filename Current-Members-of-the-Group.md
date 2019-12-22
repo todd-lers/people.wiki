@@ -14,11 +14,17 @@ He has a significant interest in open science, and how it may be used to acceler
 
 **Dr Dana Klug** (Postdoc 2019-, [LinkedIn](https://uk.linkedin.com/in/dana-klug-9829259a))
 
-**Ed Tse** (PhD student, [LinkedIn](https://www.linkedin.com/in/edwin-tse-92144155/), Twitter)
+**Ed Tse** (PhD student, [LinkedIn](https://www.linkedin.com/in/edwin-tse-92144155/), Twitter)  
+
+<img src="https://github.com/todd-lers/people/blob/master/wiki%20group%20member%20pix/Ed_Tse.jpg" height="300"> </img> 
 
 **Paul King** (PhD student, [LinkedIn](https://www.linkedin.com/in/paul-king-00547874/), Twitter)
 
+<img src="https://github.com/todd-lers/people/blob/master/wiki%20group%20member%20pix/Paul_King.jpeg" height="300"> </img> 
+
 **Mathamsanqa Bhebhe** (PhD student, [LinkedIn](https://www.linkedin.com/in/mathamsanqa-bhebhe-b53281101/), Twitter)
+
+<img src="https://github.com/todd-lers/people/blob/master/wiki%20group%20member%20pix/Tha.jpg" height="300"> </img> 
 
 **Marat Korsik** (PhD student)
 
