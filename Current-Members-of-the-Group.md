@@ -30,5 +30,7 @@ He has a significant interest in open science, and how it may be used to acceler
 
 **Jamie Batten** (PhD student, [LinkedIn](https://www.linkedin.com/in/jamie-michael-batten/))
 
-**Dmitrij Melechov** (PhD student, 2019-)
+**Dmitrij Melechov** (PhD student, 2019-)  
+
+**Yuhang (Wiesel) Wang** (MRes student 2019-)
 
