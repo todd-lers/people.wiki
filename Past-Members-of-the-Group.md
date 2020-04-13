@@ -21,9 +21,9 @@
 **Ryan Macdonald**, Visiting Student 2017 (University of Southampton)  
 **Christopher Brown**, Honours 2016 [LinkedIn](https://www.linkedin.com/in/christopher-brown-9a8291145/)  
 **Frank Jiang**, Honours 2016  
-**Alice Motion*** (nee Williamson), Postdoctoral Fellow 2012-16, now [Associate Professor, University of Sydney](https://www.sydney.edu.au/science/about/our-people/academic-staff/alice-motion.html) ([Personal Website](http://alicemotion.com/), [Wikipedia](https://en.wikipedia.org/wiki/Alice_Motion))
-**Haochuan Mao**, Visiting Student 2016 (from Nanjing University), now PhD, Wasielewski Group, Northwestern University [LinkedIn](https://www.linkedin.com/in/haochuan-mao-a14031173/)
-**Hasini Murage**, Honours 2015, now User Researcher, Australian Government Department of Human Services [LinkedIn](https://www.linkedin.com/in/hasini-murage-3a1533b4/)
+**Alice Motion*** (nee Williamson), Postdoctoral Fellow 2012-16, now [Associate Professor, University of Sydney](https://www.sydney.edu.au/science/about/our-people/academic-staff/alice-motion.html) ([Personal Website](http://alicemotion.com/), [Wikipedia](https://en.wikipedia.org/wiki/Alice_Motion))  
+**Haochuan Mao**, Visiting Student 2016 (from Nanjing University), now PhD, Wasielewski Group, Northwestern University [LinkedIn](https://www.linkedin.com/in/haochuan-mao-a14031173/)  
+**Hasini Murage**, Honours 2015, now User Researcher, Australian Government Department of Human Services [LinkedIn](https://www.linkedin.com/in/hasini-murage-3a1533b4/)  
 
 _Editing is done up to here..._
 
