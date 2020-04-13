@@ -4,6 +4,7 @@
 
 ## University College London
 
+**Robert Hanson**, Sabbatical Visitor 2020
 **Gareth (Bryn) Parry**, MSc 2019  
 **Luxsika Rajendra**, MSc 2019  
 **Manisha Virdi**, MSc 2019  
@@ -20,12 +21,12 @@
 **Ryan Macdonald**, Visiting Student 2017 (University of Southampton)  
 **Christopher Brown**, Honours 2016 [LinkedIn](https://www.linkedin.com/in/christopher-brown-9a8291145/)  
 **Frank Jiang**, Honours 2016  
+**Alice Motion*** (nee Williamson), Postdoctoral Fellow 2012-16, now [Associate Professor, University of Sydney](https://www.sydney.edu.au/science/about/our-people/academic-staff/alice-motion.html) ([Personal Website](http://alicemotion.com/), [Wikipedia](https://en.wikipedia.org/wiki/Alice_Motion))
+**Haochuan Mao**, Visiting Student 2016 (from Nanjing University), now PhD, Wasielewski Group, Northwestern University [LinkedIn](https://www.linkedin.com/in/haochuan-mao-a14031173/)
+**Hasini Murage**, Honours 2015, now User Researcher, Australian Government Department of Human Services [LinkedIn](https://www.linkedin.com/in/hasini-murage-3a1533b4/)
 
 _Editing is done up to here..._
 
-[http://www.alicewilliamson.net/ **Alice Williamson**], Postdoctoral Fellow 2012-16, now Lecturer, University of Sydney
-[https://www.linkedin.com/in/haochuan-mao-a14031173/ **Haochuan Mao**], Visiting Student 2016 (Nanjing University), now PhD, Northwestern University
-[https://www.linkedin.com/in/hasini-murage-3a1533b4/ **Hasini Murage**], Honours 2015, now User Researcher, Australian Government Department of Human Services
 [https://www.linkedin.com/in/daniel-moawad-9b996b13b/ **Daniel Moawad**], Honours 2015, now Forensic Chemist, NSW Health Pathology
 [https://www.linkedin.com/in/tianyi-zheng-944524122/ **Tianyi Zheng**], Visiting Student 2016 (Nanjing University), now PhD, University of Washington
 [https://www.linkedin.com/in/sandraast **Sandra Ast**], Postdoctoral Fellow 2013-15, now Founder/CEO, AusSI Systems
