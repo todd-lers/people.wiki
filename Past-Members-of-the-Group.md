@@ -69,8 +69,8 @@
 
 ## Queen Mary University of London
 
-|    Name    |Position|    Year    |Now|Link|
-|:------:|:------:|:------:|:------:|------|
-|**Shaimaa <br/>El-Fayyoumy**|PhD|2003-07|Technical Sales and Product Manager, <br/>De Monchy International B.V.|[LinkedIn](https://www.linkedin.com/in/shaimaa-el-fayyoumy/)|
-|**Rabab <br/>Toubar**|Chevening Scholar, then PhD <br/>at University of Massachusetts Lowell|2003-04|Assistant lecturer at Ain Shams University|[LinkedIn](https://www.linkedin.com/in/rabab-toubar-4a8ba716/)|
-|**Nisarg <br/>Pipalia**|MSc|2003-04|Doctor, NHS|[LinkedIn](https://www.linkedin.com/in/nisarg-pipalia-51872b7b/)|
+|    Name    |Position|    Year    |Now|
+|:------:|:------:|:------:|:------:|
+|**Shaimaa El-Fayyoumy** <br/>[LinkedIn](https://www.linkedin.com/in/shaimaa-el-fayyoumy/)|PhD|2003-07|Technical Sales and Product Manager, <br/>De Monchy International B.V.|
+|**Rabab Toubar** <br/>[LinkedIn](https://www.linkedin.com/in/rabab-toubar-4a8ba716/)|Chevening Scholar, then PhD <br/>at University of Massachusetts Lowell|2003-04|Assistant lecturer at Ain Shams University|
+|**Nisarg Pipalia** <br/>[LinkedIn](https://www.linkedin.com/in/nisarg-pipalia-51872b7b/)|MSc|2003-04|Doctor, NHS|
