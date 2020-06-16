@@ -4,12 +4,12 @@
 
 ## University College London
 
-|Name|Position|    Year    |Now|Link|
-|:------:|:------:|:------:|:------:|------|
-|**Robert <br/>Hanson**|Sabbatical Visitor|2020|Professor at Northeastern University|[LinkedIn](https://www.linkedin.com/in/robert-hanson-77073611/)|
-|**Gareth (Bryn) <br/>Parry**|MSc|2019||[LinkedIn](https://www.linkedin.com/in/gareth-bryn-parry-358204194/)|
-|**Luxsika <br/>Rajendra**|MSc|2019|Clinical Trial Assistant at Medpace|[LinkedIn](https://www.linkedin.com/in/luxsika-rajendra-7b6858151/)|
-|**Manisha <br/>Virdi**|MSc|2019|Strategic Account Executive at GlobalData Healthcare|[LinkedIn](https://www.linkedin.com/in/manisha-virdi-44251a147/)|
+|Name|Position|    Year    |Now|
+|:------:|:------:|:------:|:------:|
+|**Robert Hanson** <br/>[LinkedIn](https://www.linkedin.com/in/robert-hanson-77073611/)|Sabbatical Visitor|2020|Professor at Northeastern University|
+|**Gareth (Bryn) Parry** <br/>[LinkedIn](https://www.linkedin.com/in/gareth-bryn-parry-358204194/)|MSc|2019|
+|**Luxsika Rajendra** <br/>[LinkedIn](https://www.linkedin.com/in/luxsika-rajendra-7b6858151/)|MSc|2019|Clinical Trial Assistant at Medpace|
+|**Manisha Virdi** <br/>[LinkedIn](https://www.linkedin.com/in/manisha-virdi-44251a147/)|MSc|2019|Strategic Account Executive at GlobalData Healthcare|
 |||||[]()|
 
 ## University of Sydney
