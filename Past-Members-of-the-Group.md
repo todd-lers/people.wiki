@@ -5,11 +5,11 @@
 ## University College London
 
 |Name|Position|    Year    |Now|Link|
-|------|:------:|:------:|:------:|------|
-|**Robert Hanson**|Sabbatical Visitor|2020|Professor at Northeastern University|[LinkedIn](https://www.linkedin.com/in/robert-hanson-77073611/)|
-|**Gareth (Bryn) Parry**|MSc|2019||[LinkedIn](https://www.linkedin.com/in/gareth-bryn-parry-358204194/)|
-|**Luxsika Rajendra**|MSc|2019|Clinical Trial Assistant at Medpace|[LinkedIn](https://www.linkedin.com/in/luxsika-rajendra-7b6858151/)|
-|**Manisha Virdi**|MSc|2019|Strategic Account Executive at GlobalData Healthcare|[LinkedIn](https://www.linkedin.com/in/manisha-virdi-44251a147/)|
+|:------:|:------:|:------:|:------:|------|
+|**Robert <br/>Hanson**|Sabbatical Visitor|2020|Professor at Northeastern University|[LinkedIn](https://www.linkedin.com/in/robert-hanson-77073611/)|
+|**Gareth (Bryn) <br/>Parry**|MSc|2019||[LinkedIn](https://www.linkedin.com/in/gareth-bryn-parry-358204194/)|
+|**Luxsika <br/>Rajendra**|MSc|2019|Clinical Trial Assistant at Medpace|[LinkedIn](https://www.linkedin.com/in/luxsika-rajendra-7b6858151/)|
+|**Manisha <br/>Virdi**|MSc|2019|Strategic Account Executive at GlobalData Healthcare|[LinkedIn](https://www.linkedin.com/in/manisha-virdi-44251a147/)|
 |||||[]()|
 
 ## University of Sydney
@@ -70,7 +70,7 @@
 ## Queen Mary University of London
 
 |    Name    |Position|    Year    |Now|Link|
-|------|:------:|:------:|:------:|------|
-|**Shaimaa El-Fayyoumy**|PhD|2003-07|Technical Sales and Product Manager, <br/>De Monchy International B.V.|[LinkedIn](https://www.linkedin.com/in/shaimaa-el-fayyoumy/)|
-|**Rabab Toubar**|Chevening Scholar, then PhD at University of Massachusetts Lowell|2003-04|Assistant lecturer at Ain Shams University|[LinkedIn](https://www.linkedin.com/in/rabab-toubar-4a8ba716/)|
-|**Nisarg Pipalia**|MSc|2003-04|Doctor, NHS|[LinkedIn](https://www.linkedin.com/in/nisarg-pipalia-51872b7b/)|
+|:------:|:------:|:------:|:------:|------|
+|**Shaimaa <br/>El-Fayyoumy**|PhD|2003-07|Technical Sales and Product Manager, <br/>De Monchy International B.V.|[LinkedIn](https://www.linkedin.com/in/shaimaa-el-fayyoumy/)|
+|**Rabab <br/>Toubar**|Chevening Scholar, then PhD <br/>at University of Massachusetts Lowell|2003-04|Assistant lecturer at Ain Shams University|[LinkedIn](https://www.linkedin.com/in/rabab-toubar-4a8ba716/)|
+|**Nisarg <br/>Pipalia**|MSc|2003-04|Doctor, NHS|[LinkedIn](https://www.linkedin.com/in/nisarg-pipalia-51872b7b/)|
