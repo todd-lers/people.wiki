@@ -12,7 +12,11 @@ He has a significant interest in open science, and how it may be used to acceler
 
 <img src="https://github.com/todd-lers/people/blob/master/wiki%20group%20member%20pix/Fahima%20Idiris.jpg" height="300"> </img> 
 
-**Dr Dana Klug** (Postdoc 2019-, [LinkedIn](https://uk.linkedin.com/in/dana-klug-9829259a))
+**Dr Dana Klug** (Postdoc 2019-, [LinkedIn](https://uk.linkedin.com/in/dana-klug-9829259a), [Twitter](https://twitter.com/dana_klug))
+
+https://github.com/todd-lers/people/blob/master/wiki%20group%20member%20pix/Klug_photo.jpeg
+
+Dana joined the Todd group as a postdoc in July 2019 and currently contributes to the [Open Source Antibiotics](https://github.com/opensourceantibiotics) projects. She previously earned her Ph.D. from the Pollastri lab at Northeastern University, where her research focused on developing new therapeutics for neglected diseases such as human African trypanosomiasis. 
 
 **Ed Tse** (PhD student, [LinkedIn](https://www.linkedin.com/in/edwin-tse-92144155/), Twitter)  
 
